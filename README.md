@@ -8,6 +8,8 @@ Ismingizni yozing — u tungi shahar osmonida salyut bo‘lib portlaydi: uchqunl
 
 Hammasi bitta `index.html` ichida: server ham, build ham kerak emas — brauzerda ochsangiz ishlaydi.
 
+Sahifada yana: salyut ovozi (Web Audio bilan sintez qilinadi, o‘chirish tugmasi bor), story’ni to‘liq ekranda oldindan ko‘rish, do‘stlarga havola yuborish va Yangi yilgacha qolgan vaqt. iPhone’da fayl ulashish oynasi orqali to‘g‘ridan-to‘g‘ri galereyaga saqlanadi.
+
 ## Qanday ishlaydi
 
 1. **Matn → nuqtalar.** Ism yashirin canvas’ga chiziladi, `getImageData` bilan bo‘yalgan piksellar olinadi — ular harflarning nuqtalari.
